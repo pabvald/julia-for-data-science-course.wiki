@@ -1,7 +1,7 @@
 
 The objective of this _wiki_ is to specify and explain the main Julia packages that are used in each of the sections.
 
-1. Data
+1. [Data](https://github.com/pabvald/julia-for-data-science-course/wiki/Data)
 2. Linear Algebra 
 3. Statistics
 4. 
