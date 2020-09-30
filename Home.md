@@ -9,4 +9,4 @@ The objective of this _wiki_ is to specify and explain the main Julia packages t
 6. Classification 
 7. Regression
 
-**This respository is based in the [tutorial](https://github.com/JuliaAcademy/DataScience) created for [JuliaAcademy](https://juliaacademy.com/) and taught by [Huda Nassar](https://github.com/nassarhuda)
+**This respository is based in the [tutorial](https://github.com/JuliaAcademy/DataScience) created for [JuliaAcademy](https://juliaacademy.com/) and taught by [Huda Nassar](https://github.com/nassarhuda).**
